@@ -15,23 +15,11 @@ Rob will assign project teams to critique other teams' sites. So, once you have 
 
 Here are the assignments. Remember this is an individual assignment, but we're assigning who critiques who based on teams.
 
-* Newsy critiques Pri-Mo
-* Pri-Mo critiques Push
-* Push critiques RJI Innovation
-* RJI Innovation critiques Taboom
-* Taboom critiques Newsy
+* TBA
 
 Here are the class project websites:
 
-https://j4502-ss18.github.io/Taboom-Group/
-
-https://j4502-ss18.github.io/Primogroup2/home.html
-
-https://j4502-ss18.github.io/Push-Mobile/
-
-https://j4502-ss18.github.io/RJI/index.html
-
-https://j4502-ss18.github.io/NewsyGroup/
+* TBA
 
 Do:
 

@@ -40,7 +40,7 @@ A great **style guide** covers design specifics:
 - logo (probably not needed in this project)
 
 
-We've added an [ongoing list](https://github.com/J4502-ss18/class/wiki/Class-Resources-List) of resources/examples.
+We've added an [ongoing list](https://github.com/J4502-SS19/class/wiki/Class-Resources-List) of resources/examples.
 
 ***
 
