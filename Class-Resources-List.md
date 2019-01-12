@@ -260,3 +260,6 @@ Other:
 ## Resources from panel 
 - [Making Data Approachable for Younger Audiences](https://docs.google.com/presentation/d/1MsaVmjH0GS7OZRue0YdvUrmey-gZwXmtZRf6a854kSE/edit#slide=id.p)
 - [First Jupyter/Python Notebook](http://www.firstpythonnotebook.org/)
+
+## Wordpress Help 
+- [Google Fonts for Wordpress plugin](https://wordpress.org/plugins/olympus-google-fonts/)
