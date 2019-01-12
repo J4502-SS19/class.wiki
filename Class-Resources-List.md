@@ -160,25 +160,37 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [Stuck Kids](https://features.propublica.org/stuck-kids/illinois-dcfs-children-psychiatric-hospitals-beyond-medical-necessity/)
 - [The Merchant Fleet of Late Medieval and Tudor England, 1400–1580](http://www.medievalandtudorships.org)
 - [Color Wheels, Charts and Tables Throughout History](http://publicdomainreview.org/collections/colour-wheels-charts-and-tables-through-history/)
+
+Nontraditional paging: 
+- [The Serengeti Lion](http://ngm.nationalgeographic.com/serengeti-lion/index.html)
+- [Borderland](http://apps.npr.org/borderland/)
+
+Meant to be seen, not read: 
+- [Trump's Lies](https://www.nytimes.com/interactive/2017/06/23/opinion/trumps-lies.html)
+- [Every time Ford and Kavanaugh dodged a question, in one chart](https://www.vox.com/platform/amp/policy-and-politics/2018/9/28/17914308/kavanaugh-ford-question-dodge-hearing-chart)
+
+Annotations: 
 - [A field guide to the musical leitmotifs of Star Wars](https://www.newyorker.com/culture/culture-desk/a-field-guide-to-the-musical-leitmotifs-of-star-wars)
+- [Elizabeth Wurtzel on discovering the truth about her parents](https://www.thecut.com/2018/12/elizabeth-wurtzel-on-discovering-the-truth-about-her-parents.html)
+
+Big gifs: 
 - [Data Ghosts](https://apps.sciencefriday.com/data/ghosts.html)
+- [Stuck in Seattle](https://www.bloomberg.com/graphics/2015-bertha/)
+- [The History of the Option](https://www.sbnation.com/a/option-football-history)
+
 - [WaPo on solar eclipses](https://www.washingtonpost.com/graphics/national/eclipse/?tid=sm_tw&utm_term=.67e36f665299)
 - [Summers Are Getting Hotter](https://www.nytimes.com/interactive/2017/07/28/climate/more-frequent-extreme-summer-heat.html)
 - [Captain DaCosta](http://captaindacosta.com)
 - [Ship Map](https://www.shipmap.org/)
 - [A Single Div](http://a.singlediv.com)
-- [Borderland](http://apps.npr.org/borderland/)
 - [Dogs of NYC](http://project.wnyc.org/dogs-of-nyc/)
-- [Trump's Lies](https://www.nytimes.com/interactive/2017/06/23/opinion/trumps-lies.html)
 - [Beyond the Breach](http://www.espn.com/espn/feature/story/_/id/13479768/wright-thompson-life-loss-renewal-new-orleans-10-years-hurricane-katrina)
-- [Stuck in Seattle](https://www.bloomberg.com/graphics/2015-bertha/)
 - [Overlooked](https://interactives.dallasnews.com/2017/overlooked/)
 - [Dallas Pension Fund Explainer](https://interactives.dallasnews.com/2017/dallas-police-fire-pension-fund-explainer/)
 - [MLB Launch Angles](https://www.washingtonpost.com/graphics/sports/mlb-launch-angles-story/?utm_term=.b717034fd7a6)
 - [SB Nation's World Cup Bracket 2014](http://www.sbnation.com/a/world-cup-bracket-2014)
 - [The Web is Read/Write](http://www.fullcreammilk.co.uk/speaking/readwrite/script.html)
 - [The Ada Initiative](https://adainitiative.org)
-- [The Serengeti Lion](http://ngm.nationalgeographic.com/serengeti-lion/index.html)
 
 ## Video Inspiration 
 - [Jeffrey Zeldman: 20 years of Web Design and Community](https://vimeo.com/104641191)
