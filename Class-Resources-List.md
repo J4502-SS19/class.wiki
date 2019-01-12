@@ -178,6 +178,11 @@ Big gifs:
 - [Stuck in Seattle](https://www.bloomberg.com/graphics/2015-bertha/)
 - [The History of the Option](https://www.sbnation.com/a/option-football-history)
 
+Maps:
+- [US Land Use](https://www.bloomberg.com/graphics/2018-us-land-use/) 
+
+Other: 
+
 - [WaPo on solar eclipses](https://www.washingtonpost.com/graphics/national/eclipse/?tid=sm_tw&utm_term=.67e36f665299)
 - [Summers Are Getting Hotter](https://www.nytimes.com/interactive/2017/07/28/climate/more-frequent-extreme-summer-heat.html)
 - [Captain DaCosta](http://captaindacosta.com)
