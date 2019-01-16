@@ -6,7 +6,7 @@ Your site at this stage should be designed for mobile only. In Assignments 10 an
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Feb. 2. 
+This is due by noon on Friday, Feb. 8. 
 
 ### Points possible
 
@@ -56,7 +56,7 @@ Total: 35 points
 
 ###Turning it in
 
-Send your link from Github Pages to Rob via DM on Slack.
+Send your link from Github Pages to Rob via Canvas.
 
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
 
