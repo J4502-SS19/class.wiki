@@ -196,6 +196,7 @@ Other:
 - [SB Nation's World Cup Bracket 2014](http://www.sbnation.com/a/world-cup-bracket-2014)
 - [The Web is Read/Write](http://www.fullcreammilk.co.uk/speaking/readwrite/script.html)
 - [The Ada Initiative](https://adainitiative.org)
+- [Polar Bear Selfies](https://www.nationalgeographic.com/magazine/2019/02/see-what-happens-when-a-polar-bear-finds-a-camera/)
 
 ## AR/VR/360 experiences 
 - [The Winning View from Chicago](https://www.nytimes.com/video/sports/baseball/100000004741874/the-winning-view-from-chicago.html)
