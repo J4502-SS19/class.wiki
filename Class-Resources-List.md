@@ -197,6 +197,11 @@ Other:
 - [The Web is Read/Write](http://www.fullcreammilk.co.uk/speaking/readwrite/script.html)
 - [The Ada Initiative](https://adainitiative.org)
 
+## AR/VR/360 experiences 
+- [House to House: The Battle for Mosul (AP)](https://www.youtube.com/watch?v=lnvkVW9xFfg)
+- [Life on Mars (NYT)](https://www.nytimes.com/interactive/2017/05/31/science/space/life-on-mars.html?_r=0)
+- [Capturing Everest (SI)](https://www.si.com/specials/everest-climb-virtual-reality/index.html)
+
 ## Video Inspiration 
 - [Jeffrey Zeldman: 20 years of Web Design and Community](https://vimeo.com/104641191)
 - [The Future Mundane](https://vimeo.com/139358108)
