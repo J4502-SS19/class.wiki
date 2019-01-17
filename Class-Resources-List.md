@@ -198,9 +198,16 @@ Other:
 - [The Ada Initiative](https://adainitiative.org)
 
 ## AR/VR/360 experiences 
+- [The Winning View from Chicago](https://www.nytimes.com/video/sports/baseball/100000004741874/the-winning-view-from-chicago.html)
+- [A Year In Bloopers](https://www.nytimes.com/video/world/100000005540257/a-year-in-bloopers-the-making-of-the-daily-360.html)
 - [House to House: The Battle for Mosul (AP)](https://www.youtube.com/watch?v=lnvkVW9xFfg)
 - [Life on Mars (NYT)](https://www.nytimes.com/interactive/2017/05/31/science/space/life-on-mars.html?_r=0)
 - [Capturing Everest (SI)](https://www.si.com/specials/everest-climb-virtual-reality/index.html)
+- [Greenland Melting](http://emblematicgroup.com/experiences/greenland-melting/)
+- [Beneath These Restless Skies](https://www.beneathrestlessskies.com/virtual-reality-1/)
+- [Eisenhower VR (US Navy)](https://www.viveport.com/apps/ec3f2e37-799f-4629-8d1e-842ea1200563/Eisenhower_VR/)
+- [Apple ARKit](https://developer.apple.com/arkit/)
+- [Intro to ARKit (WWDC)](https://developer.apple.com/videos/play/wwdc2018/610/)
 
 ## Video Inspiration 
 - [Jeffrey Zeldman: 20 years of Web Design and Community](https://vimeo.com/104641191)
