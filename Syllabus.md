@@ -27,26 +27,26 @@ We'll be using Slack to facilitate communication about the class, but important 
 |Week|Class|Dates|Topic|
 |---|---|---|---|
 |1|Jan. 22|Intro to course, review syllabus and go over course expectations.||
-|1|Jan. 24|Introduction to web technologies, history of the Internet.||
+|1|Jan. 24|Introduction to web technologies, history of the Internet.|Join Slack and Github|
 |2|Jan. 29|Introduction to HTML||
 |2|Jan. 31|Github and Atom; build your first website|First website assignment|
 |3|Feb. 5|Intro to CSS; Introduce semester project options||
 |3|Feb. 7|CSS, continued||
 |4|Feb. 12|Color and Contrast|HTML/CSS Quiz In Class|
-|4|Feb. 14|Typography||
+|4|Feb. 14|Typography|Styled site assignment|
 |5|Feb. 19|Usability and Accessibility||
 |5|Feb. 21|HTML5||
 |6|Feb. 26|Mobile Considerations||
-|6|Feb. 28|Basic Positioning Boot Camp||
-|7|March 5|Storyboards and Mockups||
-|7|March 7|Workday for storyboards and mockups|Storyboards and Mockups|
+|6|Feb. 28|Basic Positioning Boot Camp|Usability study|
+|7|March 5|Intro to Flexbox||
+|7|March 7|Workday for storyboards and mockups|Storyboards and Mockups, Flexbox assignment|
 |8|March 12|Designing for Kindness||
 |8|March 14|Pagination, Browser testing||
 |9|March 19|Workday for first drafts||
 |9|March 21|Present First Drafts|First Drafts|
 |N/A|March 23-31|Spring Break. Throw a party. :surfer:||
 |10|April 2|Intro to Flexbox||
-|10|April 4|Flexbox and Media Queries|Flexbox assignment|
+|10|April 4|Flexbox and Media Queries||
 |11|April 9|Grid design and CSS media queries||
 |11|April 11|Advanced Grid|Responsive design assignment|
 |12|April 16|Javascript||
