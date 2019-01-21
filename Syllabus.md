@@ -2,7 +2,7 @@
 
 #### Meeting Times
 
-Section 1: 2:30-3:45 p.m. Monday/Wednesday, 214 Lee Hills Hall
+Section 1: 9:30-10:45 Tuesday and Thursday, 206 Neff Hall 
 
 #### Instructor
 
