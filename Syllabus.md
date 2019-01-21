@@ -37,20 +37,20 @@ We'll be using Slack to facilitate communication about the class, but important 
 |5|Feb. 19|Usability and Accessibility||
 |5|Feb. 21|HTML5||
 |6|Feb. 26|Mobile Considerations||
-|6|Feb. 28|Basic Positioning Boot Camp|Usability study|
+|6|Feb. 28|Workday for Storyboards and Mockups|Storyboards and Mockups, Usability study|
 |7|March 5|Intro to Flexbox||
-|7|March 7|Workday for storyboards and mockups|Storyboards and Mockups, Flexbox assignment|
-|8|March 12|Designing for Kindness||
-|8|March 14|Pagination, Browser testing||
-|9|March 19|Workday for first drafts||
-|9|March 21|Present First Drafts|First Drafts|
+|7|March 7|Advanced Flexbox|Flexbox assignment|
+|8|March 12|Workday for First Drafts||
+|8|March 14|Present First Drafts|First drafts due|
+|9|March 19|Desktop site intro. Positioning boot camp||
+|9|March 21|Grid layout||
 |N/A|March 23-31|Spring Break. Throw a party. :surfer:||
-|10|April 2|Intro to Flexbox||
-|10|April 4|Flexbox and Media Queries||
-|11|April 9|Grid design and CSS media queries||
-|11|April 11|Advanced Grid|Responsive design assignment|
-|12|April 16|Javascript||
-|12|April 18|jQuery|Javascript and jQuery assignment|
+|10|April 2|Advanced grid layout||
+|10|April 4|Grid and CSS media queries|Grid assignment|
+|11|April 9|Javascript and jQuery ||
+|11|April 11|Javascript and jQuery|Javascript and jQuery assignment|
+|12|April 16|TBA -- questions on second drafts||
+|12|April 18|TBA -- advanced design||
 |13|April 23|Work day for second drafts|
 |13|April 25|Present second drafts.|Second drafts|
 |14|April 30|Panel of journalists/alums|Second draft critiques|
