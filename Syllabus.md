@@ -25,7 +25,7 @@ Class participation is **required** in this course. You are expected to give **c
 We'll be using Slack to facilitate communication about the class, but important announcements will also be posted via email as well as on our [class Slack channel](https://j4502-SS19.slack.com). We'll use Canvas for grading, as neither this site nor Slack are FERPA-compliant. Any communication about absences, grades, etc. should be done with the course instructor via email.
 
 |Week|Class Dates|Topic|
-|---|---|---|---|
+|---|---|---|---|---|
 |1|Jan. 22|Intro to course, review syllabus and go over course expectations.||
 |1|Jan. 24|Introduction to web technologies, history of the Internet.||
 |2|Jan. 29|Introduction to HTML||
