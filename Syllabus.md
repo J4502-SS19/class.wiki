@@ -24,6 +24,41 @@ Class participation is **required** in this course. You are expected to give **c
 
 We'll be using Slack to facilitate communication about the class, but important announcements will also be posted via email as well as on our [class Slack channel](https://j4502-SS19.slack.com). We'll use Canvas for grading, as neither this site nor Slack are FERPA-compliant. Any communication about absences, grades, etc. should be done with the course instructor via email.
 
+|Week|Class Dates|Topic|
+|---|---|---|---|
+|1|Jan. 22|Intro to course, review syllabus and go over course expectations.||
+|1|Jan. 24|Introduction to web technologies, history of the Internet.||
+|2|Jan. 29|Introduction to HTML||
+|2|Jan. 31|Github and Atom; build your first website|First website assignment|
+|3|Feb. 5|Intro to CSS; Introduce semester project options||
+|3|Feb. 7|CSS, continued||
+|4|Feb. 12|Color and Contrast|HTML/CSS Quiz In Class|
+|4|Feb. 14|Typography||
+|5|Feb. 19|Usability and Accessibility||
+|5|Feb. 21|HTML5||
+|6|Feb. 26|Mobile Considerations||
+|6|Feb. 28|Basic Positioning Boot Camp||
+|7|March 5|Storyboards and Mockups||
+|7|March 7|Workday for storyboards and mockups|Storyboards and Mockups|
+|8|March 12|Designing for Kindness||
+|8|March 14|Pagination, Browser testing||
+|9|March 19|Workday for first drafts||
+|9|March 21|Present First Drafts|First Drafts|
+|N/A|March 23-31|Spring Break. Throw a party. :surfer:||
+|10|April 2|Intro to Flexbox||
+|10|April 4|Flexbox and Media Queries|Flexbox assignment|
+|11|April 9|Grid design and CSS media queries||
+|11|April 11|Advanced Grid|Responsive design assignment|
+|12|April 16|Javascript||
+|12|April 18|jQuery|Javascript and jQuery assignment|
+|13|April 23|Work day for second drafts|
+|13|April 25|Present second drafts.|Second drafts|
+|14|April 30|Panel of journalists/alums|Second draft critiques|
+|14|May 2|Data, mapping, new tools from Google news||
+|15|May 7|Grid and Flexbox review||
+|15|May 9|Evaluations, workday, wrapups||
+|Final|Thursday, May 16, 12:30-2:30 p.m.|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|Final assignment|
+
 ### Grade breakdown
 
 |Task|Points|% of Grade|
