@@ -136,6 +136,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [A Few Basic Typefaces](http://fontsinuse.com/uses/14164/massimo-vignelli-s-a-few-basic-typefaces)
 - [Why do pull quotes exist on the web?](https://adactio.com/journal/11102)
 - [Web Safe Fonts from W3](https://www.w3schools.com/cssref/css_websafe_fonts.asp)
+- [Turning Type Sideways](https://www.typography.com/blog/turning-type-sideways)
 
 ## Browser Testing 
 - [Can I Use _____?](https://caniuse.com/#)
