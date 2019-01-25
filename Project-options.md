@@ -20,3 +20,27 @@ CCA is affiliated with some major communication organizations, including ICA, AE
 The main components of the website should include the following sections: home, about, membership, newsletters, conferences, and resources and links. Dynamism and easy navigation are desirable. The current CCA website resides at cca1.org. Our system association is KACA. They do a better job than us in terms of website design. Here is the link. http://www.thekaca.org/.
 
 **Contact:** Shuhua Zhou, zhoushuh@missouri.edu
+
+## MUJW
+
+At the Missouri Urban Journalism Workshop, high school students from around the country work together with the guidance of professional journalists to produce stories, photos and broadcasts. MUJW is sponsored by the Dow Jones News Fund and takes place at the University of Missouri – Columbia. Read some of the workshoppers’ favorite quotes from sources, experiences and moments using the hashtag #MUJW Twitter. The next MUJW will take place in July 2017. The workshop is open to exceptional sophomores but junior/senior status is preferred. 
+
+We’ve typically used Wordpress, with limited customization, to house our work from the weeklong workshops. I don’t know exactly what sort of topic we’ll have for this year’s workshop yet. We typically decide that in early April, but given recent news events we could easily have lots of fodder and ideas. 
+
+Here’s the [most recent site of student work from July](https://mujw2016.wordpress.com).
+ 
+And, a few from years before: 
+
+* [2015](https://mujw2015.wordpress.com)
+
+* [2014](https://mujw2014.wordpress.com)
+
+* [2013](https://2013urbanpioneer.wordpress.com)
+
+We almost always have a page for staff and workshop participants, a page of sponsors and our digital archive. Those would be things we could work on now, though we’d likely need to add to it in late spring. 
+
+For the landing page that we’re hoping to setup off the Missouri School of Journalism site, we are collecting “behind the scene” photos and I hope to have a few testimonials from past participants and/or coaches. 
+
+The idea being that we want more than what you see here. I’m hoping to collect whatever I can find from past groups to give prospective participants and parents an idea of what we do. 
+
+Contact: Laura Johnston, johnstonlc@missouri.edu
