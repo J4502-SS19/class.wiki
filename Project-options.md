@@ -29,6 +29,8 @@ Our audiences are donors and potential donors, former Fellows (alumni) and poten
 
 We want to improve the design of our WordPress site and add some elements. We want to chose the best-suited Gutenberg-compatible theme (current theme is Candidate) and make changes for the better, while keeping the good parts. We want to add password-protected pages and Zoom capability. (I'm not sure this is the correct terminology) We want to be able to produce newsletters from the site. We want to improve the donation process and related content, and perhaps make it possible to manage transactions on the site rather than going to a third party. 
 
+**Contact:** David Reed, david@presspartners.org
+
 
 ## MUJW
 
