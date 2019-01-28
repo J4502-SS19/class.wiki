@@ -21,6 +21,15 @@ The main components of the website should include the following sections: home, 
 
 **Contact:** Shuhua Zhou, zhoushuh@missouri.edu
 
+## Alfred Friendly Press Partners redesign 
+
+Alfred Friendly Press Partners is a 35-year-old nonprofit organization that provides training in the United States and abroad for journalists from countries with underdeveloped media. During the six-month fellowship program, reporters train at the Missouri School of Journalism and within leading U.S. newsrooms so they can practice journalism that is ethical, innovative and influential. The Fellows, 316 so far from 80+ countries, learned from mentors and editors with broad experience.
+
+Our audiences are donors and potential donors, former Fellows (alumni) and potential fellows, news media partners and potential news media partners, peer organizations like the Center for International Media Assistance, the International Center for Journalists and the Committee to Protect Journalists; and foundations and corporations interested in our work.
+
+We want to improve the design of our WordPress site and add some elements. We want to chose the best-suited Gutenberg-compatible theme (current theme is Candidate) and make changes for the better, while keeping the good parts. We want to add password-protected pages and Zoom capability. (I'm not sure this is the correct terminology) We want to be able to produce newsletters from the site. We want to improve the donation process and related content, and perhaps make it possible to manage transactions on the site rather than going to a third party. 
+
+
 ## MUJW
 
 At the Missouri Urban Journalism Workshop, high school students from around the country work together with the guidance of professional journalists to produce stories, photos and broadcasts. MUJW is sponsored by the Dow Jones News Fund and takes place at the University of Missouri – Columbia. Read some of the workshoppers’ favorite quotes from sources, experiences and moments using the hashtag #MUJW Twitter. The next MUJW will take place in July 2017. The workshop is open to exceptional sophomores but junior/senior status is preferred. 
