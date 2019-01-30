@@ -29,8 +29,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 |1|Jan. 22|Intro to course, review syllabus and go over course expectations.||
 |1|Jan. 24|Introduction to web technologies, history of the Internet.|Join Slack and Github|
 |2|Jan. 29|Introduction to HTML||
-|2|Jan. 31|Github and Atom; build your first website|First website assignment|
-|3|Feb. 5|Intro to CSS; Introduce semester project options||
+|2|Jan. 31|Github and Atom; build your first website; introduce semester project options|First website assignment|
+|3|Feb. 5|Intro to CSS||
 |3|Feb. 7|CSS, continued||
 |4|Feb. 12|Color and Contrast|HTML/CSS Quiz In Class|
 |4|Feb. 14|Typography|Styled site assignment|
