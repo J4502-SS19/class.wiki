@@ -176,7 +176,8 @@ Annotations:
 - [A field guide to the musical leitmotifs of Star Wars](https://www.newyorker.com/culture/culture-desk/a-field-guide-to-the-musical-leitmotifs-of-star-wars)
 - [Elizabeth Wurtzel on discovering the truth about her parents](https://www.thecut.com/2018/12/elizabeth-wurtzel-on-discovering-the-truth-about-her-parents.html)
 
-Big gifs: 
+Big animations: 
+- [Can China Turn the Middle of Nowhere Into the Center of the World Economy?](https://www.nytimes.com/interactive/2019/01/29/magazine/china-globalization-kazakhstan.html)
 - [Data Ghosts](https://apps.sciencefriday.com/data/ghosts.html)
 - [Stuck in Seattle](https://www.bloomberg.com/graphics/2015-bertha/)
 - [The History of the Option](https://www.sbnation.com/a/option-football-history)
