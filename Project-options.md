@@ -41,6 +41,8 @@ The extension is open source and uses the WebExtensions API, making it portable 
 
 The actual project work for this class is to work with GCM to develop a more robust website for their needs, specifically one that tells the story of the project from a user's perspective rather than from a science or tech perspective. 
 
+**Contact: Sean Goggins, s@goggins.com**
+
 ## MUJW
 
 At the Missouri Urban Journalism Workshop, high school students from around the country work together with the guidance of professional journalists to produce stories, photos and broadcasts. MUJW is sponsored by the Dow Jones News Fund and takes place at the University of Missouri – Columbia. Read some of the workshoppers’ favorite quotes from sources, experiences and moments using the hashtag #MUJW Twitter. The next MUJW will take place in July 2017. The workshop is open to exceptional sophomores but junior/senior status is preferred. 
