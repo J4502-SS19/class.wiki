@@ -41,7 +41,7 @@ The extension is open source and uses the WebExtensions API, making it portable 
 
 The actual project work for this class is to work with GCM to develop a more robust website for their needs, specifically one that tells the story of the project from a user's perspective rather than from a science or tech perspective. 
 
-**Contact: Sean Goggins, s@goggins.com**
+**Contact:** Sean Goggins, s@goggins.com
 
 ## MUJW
 
