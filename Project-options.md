@@ -31,6 +31,15 @@ We want to improve the design of our WordPress site and add some elements. We wa
 
 **Contact:** David Reed, david@presspartners.org
 
+## Global Consent Manager 
+
+Don Marti at Mozilla, along with the Donald W. Reynolds Journalism Institute at the University of Missouri, realized there could be an opportunity for RJI, for researchers at Mizzou and the University of Nebraska Omaha, and the Information Trust Exchange Governing Association to take a leadership step in this area. Don introduced RJI to engineers and user researchers at Mizzou and the University of Nebraska to experiment with better ways to manage the confusing requests for “consent” to share user data.
+
+The Global Consent Manager project is the result of this collaboration, with Sean P. Goggins at Missouri and Matt Germonprez at Nebraska as lead researchers. The core implementation is a browser extension now being prototyped by the Missouri-Nebraska engineering team, which stores privacy preferences of the user in a format which is machine readable by collaborating websites – or publishers – using an existing industry standard. The preferences, expressed in a special format called a “consent string” are passed in real time with an interaction with a content- or ad-serving site is begun.
+
+The extension is open source and uses the WebExtensions API, making it portable to Firefox, Google Chrome, and other browsers. And the project is not just building the software, but also conducting in-person research with real users, to measure how well our new approach to consent management performs in two ways: first, making the experience less confusing for users, and second, more accurately reflecting the user’s preferences on how their data is shared among sites.
+
+The actual project work for this class is to work with GCM to develop a more robust website for their needs, specifically one that tells the story of the project from a user's perspective rather than from a science or tech perspective. 
 
 ## MUJW
 
