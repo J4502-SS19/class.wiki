@@ -1,5 +1,5 @@
 ## Ranking the projects
-By 5 p.m. Thursday, January 31, send your top three preferences ranked to Rob via Slack direct message. If you have a particular reason for interest in the projects you ranked, please share with me.
+By 5 p.m. Tuesday, Feb. 5, send your top three preferences ranked to Rob via Slack direct message. If you have a particular reason for interest in the projects you ranked, please share with me.
 
 **Example:**
 
