@@ -30,13 +30,13 @@ We'll be using Slack to facilitate communication about the class, but important 
 |1|Jan. 24|Introduction to web technologies, history of the Internet.|Join Slack and Github|
 |2|Jan. 29|Introduction to HTML||
 |2|Jan. 31|Github and Atom; build your first website; introduce semester project options|First website assignment|
-|3|Feb. 5|Intro to CSS||
-|3|Feb. 7|CSS, continued||
-|4|Feb. 12|Color and Contrast|HTML/CSS Quiz In Class|
-|4|Feb. 14|Typography|Styled site assignment|
-|5|Feb. 19|Usability and Accessibility||
-|5|Feb. 21|HTML5||
-|6|Feb. 26|Mobile Considerations||
+|3|Feb. 5|~Intro to CSS~||
+|3|Feb. 7|~CSS, continued~||
+|4|Feb. 12|Intro to CSS||
+|4|Feb. 14|CSS, continued||
+|5|Feb. 19|Color and Contrast|HTML/CSS Quiz In Class|
+|5|Feb. 21|Typography|Styled Site Asssignment|
+|6|Feb. 26|Usability and Accessibility||
 |6|Feb. 28|Workday for Storyboards and Mockups|Storyboards and Mockups, Usability study|
 |7|March 5|Intro to Flexbox||
 |7|March 7|Advanced Flexbox|Flexbox assignment|
