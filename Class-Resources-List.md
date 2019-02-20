@@ -83,8 +83,9 @@ Here you'll find a list of class resources that will help you through various as
 - [Backgrounds](https://www.w3schools.com/css/css_background.asp)
 - [Transparent Backgrounds](https://css-tricks.com/snippets/css/transparent-background-images/)
 
-## Miscellaneous CSS Hacks 
-[Quick Reminder that Details/Summary is the Easiest Way Ever to Make an Accordion](https://css-tricks.com/quick-reminder-that-details-summary-is-the-easiest-way-ever-to-make-an-accordion/)
+## Miscellaneous CSS Tricks and Fun Stuff  
+- [Quick Reminder that Details/Summary is the Easiest Way Ever to Make an Accordion](https://css-tricks.com/quick-reminder-that-details-summary-is-the-easiest-way-ever-to-make-an-accordion/)
+- [Three ways to build Crouwel's Hiroshima poster in CSS](https://hiddedevries.nl/en/blog/2019-01-31-three-ways-to-build-crouwels-hiroshima-poster-in-css)
 
 ## Grid (Background) References
 - [CSS Grid Builder](http://zurb.com/playground/css-grid-builder)
