@@ -35,6 +35,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Empathy Prompts](https://empathyprompts.net/)
 - [Designing for Accessibility (SOFLUX)](https://www.slideshare.net/donahuephoto/designing-for-accessibility-soflux)
 - [Accessibility is Not Enough](https://www.nngroup.com/articles/accessibility-is-not-enough/)
+- [Building Accessible Websites and Apps is a Moral Obligation](https://gomakethings.com/building-accessible-websites-and-apps-is-a-moral-obligation/)
 - [All technology is assistive](https://backchannel.com/all-technology-is-assistive-ac9f7183c8cd#.s5y72qvbg)
 
 ## Design Philosophy
@@ -85,6 +86,7 @@ Here you'll find a list of class resources that will help you through various as
 
 ## Miscellaneous CSS Tricks and Fun Stuff  
 - [Quick Reminder that Details/Summary is the Easiest Way Ever to Make an Accordion](https://css-tricks.com/quick-reminder-that-details-summary-is-the-easiest-way-ever-to-make-an-accordion/)
+- [Javascript Free Accordions](https://gomakethings.com/javascript-free-accordions/)
 - [Three ways to build Crouwel's Hiroshima poster in CSS](https://hiddedevries.nl/en/blog/2019-01-31-three-ways-to-build-crouwels-hiroshima-poster-in-css)
 
 ## Grid (Background) References
