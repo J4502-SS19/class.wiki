@@ -219,6 +219,10 @@ Other:
 - [Apple ARKit](https://developer.apple.com/arkit/)
 - [Intro to ARKit (WWDC)](https://developer.apple.com/videos/play/wwdc2018/610/)
 
+## Coaching Resources 
+- [Digital Women Leaders](https://www.digitalwomenleaders.com)
+- [News Nerdery (Site and Slack channel)](https://newsnerdery.org)
+
 ## Video Inspiration 
 - [Jeffrey Zeldman: 20 years of Web Design and Community](https://vimeo.com/104641191)
 - [The Future Mundane](https://vimeo.com/139358108)
