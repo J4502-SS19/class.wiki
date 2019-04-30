@@ -223,6 +223,7 @@ Other:
 - [Digital Women Leaders](https://www.digitalwomenleaders.com)
 - [News Nerdery (Site and Slack channel)](https://newsnerdery.org)
 - [IRE Listservs](https://www.ire.org/resource-center/listservs)
+- [An editors guide to creating an online portfolio](https://www.poynter.org/newsletters/2018/an-editor%C2%92s-guide-to-creating-an-online-portfolio/)
 
 ## Video Inspiration 
 - [Jeffrey Zeldman: 20 years of Web Design and Community](https://vimeo.com/104641191)
