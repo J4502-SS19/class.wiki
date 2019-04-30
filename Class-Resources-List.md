@@ -222,6 +222,7 @@ Other:
 ## Coaching Resources 
 - [Digital Women Leaders](https://www.digitalwomenleaders.com)
 - [News Nerdery (Site and Slack channel)](https://newsnerdery.org)
+- [IRE Listservs](https://www.ire.org/resource-center/listservs)
 
 ## Video Inspiration 
 - [Jeffrey Zeldman: 20 years of Web Design and Community](https://vimeo.com/104641191)
