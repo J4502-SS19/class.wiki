@@ -11,6 +11,7 @@ Here you'll find a list of class resources that will help you through various as
 - [The Web We Have To Save](https://medium.com/matter/the-web-we-have-to-save-2eb1fe15a426#.qwq77canx)
 - [Continuum](https://adactio.com/journal/6692/)
 - [The Long Web](http://aneventapart.com/news/post/the-long-web-by-jeremy-keith-an-event-apart-video)
+- [An Oral History of the Hamburger Menu](https://www.invisionapp.com/inside-design/an-oral-history-of-the-hamburger-icon-from-the-people-who-were-there/)
 - [What Comes Next is the Future](https://vimeo.com/177267839)
 - [What We Get Wrong About Technology](http://timharford.com/2017/08/what-we-get-wrong-about-technology/)
 - [12 Things Everyone Should Understand about Tech](https://anildash.com/2018/04/07/12-things-everyone-should-understand-about-tech/)
