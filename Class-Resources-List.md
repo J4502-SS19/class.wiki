@@ -194,6 +194,7 @@ Maps:
 
 Other: 
 
+- [Notre Dame fire](https://www.nytimes.com/interactive/2019/07/16/world/europe/notre-dame.html)
 - [WaPo on solar eclipses](https://www.washingtonpost.com/graphics/national/eclipse/?tid=sm_tw&utm_term=.67e36f665299)
 - [Summers Are Getting Hotter](https://www.nytimes.com/interactive/2017/07/28/climate/more-frequent-extreme-summer-heat.html)
 - [Captain DaCosta](http://captaindacosta.com)
